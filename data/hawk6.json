@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-17T03:53:05.446733Z",
-  "epoch": "2026-12-17T03:53:05.101425Z",
+  "generated_at": "2026-12-17T12:04:22.961759Z",
+  "epoch": "2026-12-17T12:04:22.770626Z",
   "source": "https://celestrak.org/NORAD/elements/gp.php?NAME=HAWK&FORMAT=tle",
   "satellites": [
     {
       "name": "HAWK-6B",
       "line1": "1 55324U 23011A   26350.40054740  .00003027  00000+0  12891-3 0  9991",
-      "line2": "2 55324  40.5004   8.1254 0004255 258.1840 101.8493 15.24374793215647",
+      "line2": "2 55324  40.5004   8.1254 0004254 258.1840 101.8493 15.24374793215646",
       "norad_id": "55324",
       "inclination_deg": 40.5004,
       "period_minutes": 94.46495747716028,
       "position": {
         "name": "HAWK-6B",
         "norad_id": "55324",
-        "timestamp": "2026-12-17T03:53:05.101425Z",
-        "latitude_deg": -26.696033470499806,
-        "longitude_deg": 75.44498055088778,
-        "altitude_km": 496.9091964476249,
-        "velocity_kms": 7.618135561121744
+        "timestamp": "2026-12-17T12:04:22.770626Z",
+        "latitude_deg": -35.047339222643735,
+        "longitude_deg": 39.690694069195864,
+        "altitude_km": 499.9104536831797,
+        "velocity_kms": 7.616470857826109
       }
     },
     {
@@ -30,11 +30,11 @@
       "position": {
         "name": "HAWK-6C",
         "norad_id": "55326",
-        "timestamp": "2026-12-17T03:53:05.101425Z",
-        "latitude_deg": -28.516502698357538,
-        "longitude_deg": 75.67169388735468,
-        "altitude_km": 497.3214475468496,
-        "velocity_kms": 7.618020152381351
+        "timestamp": "2026-12-17T12:04:22.770626Z",
+        "latitude_deg": -33.658482007789566,
+        "longitude_deg": 40.43277221589964,
+        "altitude_km": 499.2340552265317,
+        "velocity_kms": 7.616928620355678
       }
     },
     {
@@ -47,11 +47,11 @@
       "position": {
         "name": "HAWK-6A",
         "norad_id": "55327",
-        "timestamp": "2026-12-17T03:53:05.101425Z",
-        "latitude_deg": -28.4149410178205,
-        "longitude_deg": 77.11347302001256,
-        "altitude_km": 497.1860666558369,
-        "velocity_kms": 7.61815019898541
+        "timestamp": "2026-12-17T12:04:22.770626Z",
+        "latitude_deg": -33.74273577994109,
+        "longitude_deg": 41.85062589657523,
+        "altitude_km": 499.5333467775755,
+        "velocity_kms": 7.616613865062557
       }
     }
   ]
