@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T21:12:37.505774Z",
-  "epoch": "2026-12-26T21:12:37.164532Z",
+  "generated_at": "2026-12-27T03:23:35.916534Z",
+  "epoch": "2026-12-27T03:23:35.683814Z",
   "source": "https://celestrak.org/NORAD/elements/gp.php?NAME=HAWK&FORMAT=tle",
   "satellites": [
     {
@@ -13,11 +13,11 @@
       "position": {
         "name": "HAWK-6B",
         "norad_id": "55324",
-        "timestamp": "2026-12-26T21:12:37.164532Z",
-        "latitude_deg": 4.084061078514845,
-        "longitude_deg": -101.9206968485942,
-        "altitude_km": 490.04343845486665,
-        "velocity_kms": 7.623120744103816
+        "timestamp": "2026-12-27T03:23:35.683814Z",
+        "latitude_deg": -11.691528215737065,
+        "longitude_deg": 144.8636461569204,
+        "altitude_km": 491.9295408991206,
+        "velocity_kms": 7.621494726435332
       }
     },
     {
@@ -30,11 +30,11 @@
       "position": {
         "name": "HAWK-6C",
         "norad_id": "55326",
-        "timestamp": "2026-12-26T21:12:37.164532Z",
-        "latitude_deg": 6.348612598320034,
-        "longitude_deg": -102.42786997842089,
-        "altitude_km": 489.9063179348704,
-        "velocity_kms": 7.623367221928974
+        "timestamp": "2026-12-27T03:23:35.683814Z",
+        "latitude_deg": -9.470433335884897,
+        "longitude_deg": 144.42352456052245,
+        "altitude_km": 491.38660490556873,
+        "velocity_kms": 7.621916076138038
       }
     },
     {
@@ -47,11 +47,11 @@
       "position": {
         "name": "HAWK-6A",
         "norad_id": "55327",
-        "timestamp": "2026-12-26T21:12:37.164532Z",
-        "latitude_deg": 6.22946799926617,
-        "longitude_deg": -100.92837929475479,
-        "altitude_km": 490.09632944927034,
-        "velocity_kms": 7.623149778580259
+        "timestamp": "2026-12-27T03:23:35.683814Z",
+        "latitude_deg": -9.587799013850315,
+        "longitude_deg": 145.92228767824784,
+        "altitude_km": 491.4715557847105,
+        "velocity_kms": 7.6218298162928875
       }
     }
   ]
